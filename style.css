@@ -30,7 +30,7 @@
 }
 
 .light-or{
-    background-image: url('/assets/light-out.png');
+    background-image: url('./assets/light-out.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -41,12 +41,12 @@
 }
 
 .light-and.active{
-    background-image: url('/assets/light-up.png');
+    background-image: url('./assets/light-up.png');
     margin-left: 15px;
 }
 
 .light-or.active{
-    background-image: url('/assets/light-up.png');
+    background-image: url('./assets/light-up.png');
     margin-left: 15px;
 }
 
@@ -58,7 +58,7 @@
 }
 
 .buttons button{
-    background-image: url('/assets/button-off.png');
+    background-image: url('./assets/button-off.png');
     background-size: contain;
     background-position: center;
     background-repeat: no-repeat;
@@ -68,7 +68,7 @@
 }
 
 .buttons button.active{
-    background-image: url('/assets/button-on.png');
+    background-image: url('./assets/button-on.png');
 }
 
 @media (max-width: 768px) {
