@@ -19,7 +19,7 @@
 }
 
 .light-and{
-    background-image: url('/assets/light-out.png');
+    background-image: url('./assets/light-out.png');
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
