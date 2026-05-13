@@ -1,0 +1,82 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    display:flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.light-and{
+    background-image: url('/assets/light-out.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+.light-or{
+    background-image: url('/assets/light-out.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 200px;
+    height: 200px;
+    margin-top: 10px;
+    margin-right: 5px;
+}
+
+.light-and.active{
+    background-image: url('/assets/light-up.png');
+    margin-left: 15px;
+}
+
+.light-or.active{
+    background-image: url('/assets/light-up.png');
+    margin-left: 15px;
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.buttons button{
+    background-image: url('/assets/button-off.png');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    width: 200px;
+    height: 200px;
+    border: none;
+}
+
+.buttons button.active{
+    background-image: url('/assets/button-on.png');
+}
+
+@media (max-width: 768px) {
+    .container{
+        flex-direction: column;
+    }
+    .light-and, .light-or, .buttons button{
+        width: 150px;
+        height: 150px;
+    }
+}
